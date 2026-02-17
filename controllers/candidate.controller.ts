@@ -264,8 +264,3 @@ export async function getApplicationsByCandidate(req, res) {
   res.json({ jobs });
 }
 */
-
-// login candidate (gateway-serivce)
-// get all jobs
-// apply to job
-// chatting
